@@ -1,0 +1,43 @@
+# ---- Dependencies ----
+node_modules/
+web-tool/node_modules/
+web-tool/client/node_modules/
+
+# ---- Env / secrets ----
+.env
+.env.local
+.env.*.local
+web-tool/.env
+web-tool/client/.env
+!.env.example
+!web-tool/.env.example
+
+# ---- Build output ----
+dist/
+build/
+web-tool/client/dist/
+
+# ---- Logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ---- Test / generated output (không cần track file kết quả sinh ra) ----
+_test_output.xlsx
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor / tool configs ----
+.vscode/
+.idea/
+.claude/
+
+# ---- ngrok ----
+ngrok.log
+
+# ---- Misc ----
+*.tmp
+.cache/
