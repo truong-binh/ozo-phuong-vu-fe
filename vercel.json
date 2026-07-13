@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ten-backend-cua-ban.onrender.com/api/:path*"
+    },
+    {
+      "source": "/auth/:path*",
+      "destination": "https://ten-backend-cua-ban.onrender.com/auth/:path*"
+    }
+  ]
+}

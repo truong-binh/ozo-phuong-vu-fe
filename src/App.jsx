@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 const DEFAULT_URL =
   'https://bgptnxhanmd.sg.larksuite.com/wiki/O6r6wP2Jki7nb0kQHz8lXm0Qgkb?fromScene=spaceOverview&sheet=60207f';
 
-const BACKEND_URL = 'https://5e31-117-4-246-38.ngrok-free.app';
+const BACKEND_URL = ''; // Để trống khi chạy dev ở localhost để dùng Vite Proxy (tránh lỗi cookie)
 
 function numToCol(n) {
   let s = '';
