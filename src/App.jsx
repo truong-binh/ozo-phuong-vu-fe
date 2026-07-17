@@ -28,16 +28,16 @@ const defaultCfg = {
   larkSheetName: '',
   lastCol: 'BZ',
   maxRows: 5000,
-  headerRow: 1,
+  headerRow: 2,
   skuCol: 'B',
-  orderCol: 'I',
-  recvCol: 'J',
-  statusCol: 'AP',
+  orderCol: 'J',
+  recvCol: 'K',
+  statusCol: 'AQ',
   processValue: 'On process',
   // Excel target
   targetSheet: 'Tồn kho & Kế hoạch đặt hàng',
   excelKeyCol: 'A',
-  excelTargetCol: 'G',
+  excelTargetCol: 'H',
   excelFirstRow: 3,
 };
 
